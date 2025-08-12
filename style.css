@@ -1,0 +1,72 @@
+body {
+  background-color: black;
+  color: white;
+  opacity: 1;
+}
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(92, 85, 85, 0.6);
+
+  z-index: 1000;
+  display: flex;
+
+  align-items: center;
+  padding: 0 40px;
+  transition: all 0.3s ease;
+}
+.logo-img {
+  width: 50px;
+}
+.links-hover {
+  position: relative;
+  text-decoration: none; /* Remove default underline */
+}
+
+.links-hover::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px; /* Space below text */
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  transition: width 0.3s ease;
+}
+
+.links-hover:hover::after {
+  width: 100%;
+}
+
+.links-hover.active::after {
+  width: 100%;
+}
+.mt-10 {
+  margin-top: 10rem;
+}
+
+.slider-text {
+  top: -100px;
+  h5 {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+}
+.overflow-visible {
+  overflow: visible;
+}
+.reflect {
+  -webkit-box-reflect: below -70px linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent);
+}
+.discover {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.border-thin {
+  border-top: 0.1px solid #fff; /* You can change the color */
+}
